@@ -13,6 +13,7 @@ obj/
 Debug/
 Release/
 .vs/
+*.sln
 
 
 # VSCode
