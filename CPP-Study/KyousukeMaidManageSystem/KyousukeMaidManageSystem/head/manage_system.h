@@ -6,7 +6,9 @@ using namespace std;
 #include"BattleMaid.h"
 #include"PersonalMaid.h"
 #include<fstream>
-#define FILE1 "maidfile.txt"
+#include<algorithm>
+
+#define FILE1 "../data/maidfile.txt"
 
 class manageSystem
 {
@@ -44,7 +46,7 @@ public:
 	void Find_Maid();
 
 	//为女仆排序
-
+	void Sort_Maid();
 	//清空女仆
 	void Clean_Maid();
 	
